@@ -10,4 +10,4 @@ def test_index():
     from app import app
     response = app.test_client().get('/')
     assert response.status_code == 200
-    assert b"versi 3" in response.data
+    assert b"Versi 3" in response.data
